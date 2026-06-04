@@ -1,0 +1,10 @@
+# virtual environments
+.venv/
+venv/
+env/
+.env
+
+data/
+Logs_Checkpoints/
+__pycache__/
+inference_results/
